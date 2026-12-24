@@ -1,6 +1,4 @@
 {
-  "khoa_tat_ca": false,
-  "thu_hoi_may": [],
-  "thu_hoi_key": [],
-  "thong_bao": "Key / máy này đã bị thu hồi quyền dùng."
+  "du_lieu": "{\"khoa_tat_ca\": false, \"luc\": 1798115382, \"thu_hoi\": [], \"tin\": \"\"}",
+  "chu_ky": "fad3568a37a4b4e0671211682ea9bd276cf340f5bdf07dcd02ba5e6e492bc3db85b98af284c9500ec2cbbad1c3c81fba54dae551f4804da6097cafe827f96e0b"
 }
