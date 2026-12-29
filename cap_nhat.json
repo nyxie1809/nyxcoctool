@@ -1,4 +1,4 @@
 {
-  "du_lieu": "{\"ban\": \"3.38\", \"nen\": \"c73fb5ac64ae0150\", \"phien\": 1798554403, \"quan_trong\": false, \"sha256\": \"fd48baa4200ecefadd2e5faaa4c3a3273992881354007f44eb924733e111f96a\", \"tai\": \"\", \"tin\": \"Sửa Cuộc thi câu cá: tự đóng bảng 'Cấp Vận May' (cỏ 4 lá) che vùng nước, và tự đo độ trễ cú bấm theo từng máy để bấm trúng vùng vàng chính xác hơn.\", \"url\": \"https://raw.githubusercontent.com/nyxie1809/nyxcoctool/main/cap_nhat/app.exe\"}",
-  "chu_ky": "9b6a892ae27d3df6c53a1642df6fbb3c39a87f9a05db6b14fa9558b8188b4b9540a2ad2ea23271f05ceee498928fa08c2a0366f4a310fafa32c7d9ed4475150c"
+  "du_lieu": "{\"ban\": \"3.39\", \"nen\": \"c73fb5ac64ae0150\", \"phien\": 1798559075, \"quan_trong\": false, \"sha256\": \"67f0ce875643f6edf40f81b926913c31cdcba0647c855085241b2a5d07d759a0\", \"tai\": \"\", \"tin\": \"Câu cá nhanh và trúng hơn trên mọi máy (tự canh theo tốc độ từng máy), rải mồi đủ số bịch không dừng giữa chừng, hạn chế cả đội rải trùng, và bảng 'Cấp Vận May' tự tắt cả khi đang rải mồi.\", \"url\": \"https://raw.githubusercontent.com/nyxie1809/nyxcoctool/main/cap_nhat/app.exe\"}",
+  "chu_ky": "67ab2a79774f6be01e245ba87e68f9de792cfb81a1f7377448d7b8e4ce5488ef98c02d5e1b37466611f8b13234e0c3a638b8acec0bf7ec7edd9698b01681c803"
 }
