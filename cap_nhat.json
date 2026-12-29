@@ -1,4 +1,4 @@
 {
-  "du_lieu": "{\"ban\": \"3.37\", \"nen\": \"c73fb5ac64ae0150\", \"phien\": 1798551696, \"quan_trong\": false, \"sha256\": \"4f275292cfb9cae6bab81329cea163c3bc3b778c9db2831ca8fc5e4aee6b88a9\", \"tai\": \"\", \"tin\": \"Sửa Cuộc thi câu cá: tự đóng bảng 'Kỷ lục mới!' (trước đây tool đứng im rồi dừng và đếm nhầm là hụt cá), sửa số 'Cần còn' đôi khi hiển thị sai, và khi tắt 'Tự rải mồi' mà thiếu mồi thì dừng ngay không tốn cần đi tìm mồi.\", \"url\": \"https://raw.githubusercontent.com/nyxie1809/nyxcoctool/main/cap_nhat/app.exe\"}",
-  "chu_ky": "70a4aa5ff498ee68f970a4777dd04c02566d85fa2d49eef6b8ce7830245f961d7a8b945655f124bb2f742c9489f71e796655f22cc827bd4bc3abb5f4a75a6407"
+  "du_lieu": "{\"ban\": \"3.38\", \"nen\": \"c73fb5ac64ae0150\", \"phien\": 1798554403, \"quan_trong\": false, \"sha256\": \"fd48baa4200ecefadd2e5faaa4c3a3273992881354007f44eb924733e111f96a\", \"tai\": \"\", \"tin\": \"Sửa Cuộc thi câu cá: tự đóng bảng 'Cấp Vận May' (cỏ 4 lá) che vùng nước, và tự đo độ trễ cú bấm theo từng máy để bấm trúng vùng vàng chính xác hơn.\", \"url\": \"https://raw.githubusercontent.com/nyxie1809/nyxcoctool/main/cap_nhat/app.exe\"}",
+  "chu_ky": "9b6a892ae27d3df6c53a1642df6fbb3c39a87f9a05db6b14fa9558b8188b4b9540a2ad2ea23271f05ceee498928fa08c2a0366f4a310fafa32c7d9ed4475150c"
 }
