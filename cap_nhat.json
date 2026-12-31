@@ -1,4 +1,4 @@
 {
-  "du_lieu": "{\"ban\": \"3.41\", \"nen\": \"c73fb5ac64ae0150\", \"phien\": 1798693190, \"quan_trong\": false, \"sha256\": \"e301e213d905bb0a16ab750074fa03bb3ca4fc9975b3df4b5e3ff1f9c1ea4ed0\", \"tai\": \"\", \"tin\": \"Sửa lỗi bản 3.40 không đọc được chữ trong game. Ai đã lên 3.40 hãy cập nhật ngay. Tổng tấn công tìm đúng kênh liên minh theo hình khiên và kéo danh sách kênh ổn định hơn.\", \"url\": \"https://raw.githubusercontent.com/nyxie1809/nyxcoctool/main/cap_nhat/app_1798693190.exe\"}",
-  "chu_ky": "770fbf291829de35f14863c05badbbd8135a12ac5bfa861338e7990a800702fb662e49760f9c463be993d5e629362ad724233a2b73ab03524b6dec7b46001302"
+  "du_lieu": "{\"ban\": \"3.42\", \"nen\": \"c73fb5ac64ae0150\", \"phien\": 1798698735, \"quan_trong\": false, \"sha256\": \"26f9b88f469c9403870e2a091d000ba535f376ffff22520f3b08b85918062b68\", \"tai\": \"\", \"tin\": \"Sửa lỗi Tự đi map bấm Triển Khai Nhanh liên tục khi để giả lập màn ngang. Cập nhật app ổn định hơn: tự thử lại khi tệp bị phần mềm diệt virus giữ, và báo rõ lý do nếu không cập nhật được.\", \"url\": \"https://raw.githubusercontent.com/nyxie1809/nyxcoctool/main/cap_nhat/app_1798698735.exe\"}",
+  "chu_ky": "d843d09d8fba0d26b5db0b2822171a7f4c5d11e4e9ee98ad6b5406f4204a78a702c6a598cfd1a561097cf767ebe3ab6e0c240cf262d86ad86f687eac3c69080f"
 }
