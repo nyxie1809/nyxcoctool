@@ -1,4 +1,4 @@
 {
-  "du_lieu": "{\"ban\": \"3.42\", \"nen\": \"c73fb5ac64ae0150\", \"phien\": 1798698735, \"quan_trong\": false, \"sha256\": \"26f9b88f469c9403870e2a091d000ba535f376ffff22520f3b08b85918062b68\", \"tai\": \"\", \"tin\": \"Sửa lỗi Tự đi map bấm Triển Khai Nhanh liên tục khi để giả lập màn ngang. Cập nhật app ổn định hơn: tự thử lại khi tệp bị phần mềm diệt virus giữ, và báo rõ lý do nếu không cập nhật được.\", \"url\": \"https://raw.githubusercontent.com/nyxie1809/nyxcoctool/main/cap_nhat/app_1798698735.exe\"}",
-  "chu_ky": "d843d09d8fba0d26b5db0b2822171a7f4c5d11e4e9ee98ad6b5406f4204a78a702c6a598cfd1a561097cf767ebe3ab6e0c240cf262d86ad86f687eac3c69080f"
+  "du_lieu": "{\"ban\": \"3.43\", \"nen\": \"c73fb5ac64ae0150\", \"phien\": 1798804075, \"quan_trong\": false, \"sha256\": \"8bcc172f7bb0daa669514b71781a74b73e1de877150bf439afd7915deb3d6835\", \"tai\": \"\", \"tin\": \"- Tự đi map: kéo thẻ không ăn thì tự thử cách kéo khác (nếu máy có), vẫn không được thì dừng và báo rõ.\\n- Đọc đúng hệ của địch ở màn dọc 720x1280 và 1080x1920, nên tự xếp đội chuẩn hơn.\\n- Chọn đội: không còn ưu tiên đội bị thay quá nhiều con.\", \"url\": \"https://raw.githubusercontent.com/nyxie1809/nyxcoctool/main/cap_nhat/app_1798804075.exe\"}",
+  "chu_ky": "65927e37cb0895c26532db298a91bbba7300f940a8156500978d586a9f18eee6b2d45635f3608568f10586914a70172595b06a15c03f507dd9a478eb3831af0c"
 }
